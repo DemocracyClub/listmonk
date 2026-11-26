@@ -6,9 +6,14 @@
 <form method="post" action="" class="form">
     <div class="ds-field">
         <label for="email">{{ L.T "subscribers.email" }}</label>
-        <input id="email" name="email" required="true" type="email">
-        <input name="nonce" class="ds-visually-hidden" value="">
+        <input id="email" name="email" required="true" type="email" autocomplete="email">
     </div>
+
+    {{/* Honeypot: listmonk rejects the sign-up if this has a value, so it must
+         be fully hidden (not just visually) to stop autofill and keyboard or
+         screen reader users from filling it in. */}}
+    <input name="nonce" value="" type="text" style="display: none" hidden
+           tabindex="-1" autocomplete="off" aria-hidden="true">
 
     <div class="ds-field">
         <label for="name">{{ L.T "public.subName" }}</label>
