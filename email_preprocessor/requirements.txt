@@ -1,4 +1,4 @@
-starlette==0.37.2
-uvicorn==0.35.0
-Markdown==3.6
+starlette==1.10.0
+uvicorn==0.54.0
+Markdown==3.11.4
 Jinja2==3.1.6

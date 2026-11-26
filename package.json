@@ -1,7 +1,5 @@
 {
-  "dependencies": {
-    "cdk": "^2.108.0",
-    "esbuild": "^0.19.2",
-    "yarn": "^1.22.19"
+  "devDependencies": {
+    "aws-cdk": "2.1149.0"
   }
 }
