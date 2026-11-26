@@ -5,7 +5,7 @@ import pytest
 import requests
 import responses
 from freezegun import freeze_time
-from moto import mock_scheduler
+from moto import mock_aws
 from onboard_scheduler.handler import (
     get_subscribers,
     handler,
@@ -47,7 +47,7 @@ def rsps():
 
 @pytest.fixture()
 def scheduler_client(aws_credentials):
-    with mock_scheduler():
+    with mock_aws():
         yield boto3.client("scheduler", region_name="eu-west-2")
 
 

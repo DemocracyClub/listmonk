@@ -5,6 +5,12 @@ extend-exclude = "cdk.out|node_modules"
 
 [tool.ruff]
 line-length = 80
+extend-exclude = [
+    "cdk.out",
+    "/node_modules",
+]
+
+[tool.ruff.lint]
 ignore = ["E501"]
 extend-select = [
     "I",
@@ -12,10 +18,6 @@ extend-select = [
     "SIM",
     "Q003",
     "RET",
-]
-extend-exclude = [
-    "cdk.out",
-    "/node_modules",
 ]
 
 [tool.mypy]
